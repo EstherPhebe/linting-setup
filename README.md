@@ -1,0 +1,1 @@
+## Reusable linting setup
